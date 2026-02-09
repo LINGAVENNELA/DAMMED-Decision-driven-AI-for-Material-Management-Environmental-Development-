@@ -1,2 +1,0 @@
-# DAMMED-Decision-driven-AI-for-Material-Management-Environmental-Development-
-This is a 3 agent {current} interaction model where the model analyzes the picture that one uploads and detects the type of object  and analyzes the type of material and categorizes each object , whether it could be reused , recycled , upcycled and  provides the resell value it also consists of a community store where user can sell their creations 
